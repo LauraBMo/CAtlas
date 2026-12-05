@@ -1,0 +1,19 @@
+digraph focus {
+  graph [rankdir=LR nodesep=0.35 ranksep=0.9 fontname=Helvetica];
+  node [shape=box style="rounded,filled" fontname=Helvetica fontsize=10 margin=0.08];
+  edge [fontname=Helvetica fontsize=8 fontcolor="#57606a" color="#8c959f"];
+  "fam/n35-5-term-2-witness" [label="n35-5-term-2-witness\nDegree 35, all 40,920 supports …" fillcolor="#e8f5ec" color="#1f6feb" penwidth=1];
+  "fam/n35-centred-5-term" [label="n35-centred-5-term\nDegree 35, centred, exactly fiv…" fillcolor="#e8f5ec" color="#1f6feb" penwidth=2];
+  "fam/n35-support-5-term" [label="n35-support-5-term\nDegree 35, at most five nonzero…" fillcolor="#e8f5ec" color="#1f6feb" penwidth=1];
+  "res/ca35-five-term" [label="ca35-five-term\nDegree 35, at most five terms: …" fillcolor="#e8f5ec" color="#1a7f37" penwidth=1];
+  "strat/n35" [label="n35\nDegree 35 — first open odd de…" fillcolor="#fff6e0" color="#8c8c8c" penwidth=1];
+  "fam/n35-5-term-2-witness" -> "strat/n35" [label="part_of"];
+  "fam/n35-5-term-2-witness" -> "fam/n35-centred-5-term" [label="distinct_from"];
+  "fam/n35-centred-5-term" -> "strat/n35" [label="part_of"];
+  "fam/n35-centred-5-term" -> "fam/n35-support-5-term" [label="part_of"];
+  "fam/n35-centred-5-term" -> "res/ca35-five-term" [label="settled_by"];
+  "fam/n35-centred-5-term" -> "fam/n35-5-term-2-witness" [label="distinct_from"];
+  "fam/n35-support-5-term" -> "strat/n35" [label="part_of"];
+  "fam/n35-support-5-term" -> "fam/n35-centred-5-term" [label="reduces_to"];
+  "fam/n35-support-5-term" -> "res/ca35-five-term" [label="settled_by"];
+}

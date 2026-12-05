@@ -1,0 +1,6 @@
+[deps]
+CAtlas = "b135a6d7-d647-40e7-8ef0-abae85af6362"
+Documenter = "e30172f5-a6a5-5a46-863b-614d45cd2de4"
+
+[sources]
+CAtlas = {path = ".."}
