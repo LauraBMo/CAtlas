@@ -1,0 +1,10 @@
+PASS framework: e_r(beta)=f^(n-r)(beta)/(n-r)! on the pattern family
+PASS Phase A (e2=e3=0, e4!=0): Lambda-condition has no integer root >= 6  [-1, 4, 5]
+PASS Phase A: Lambda=1 (witness=rung-4 root) impossible
+PASS Phase A: pentagon sub-case e4=0 fails rung 5: c4-4c5-1 < 0 for n>=6
+PASS Phase B (e2=0, e3!=0): eliminant has no integer root >= 6  [3, 4, 5]
+PASS Branch A, sub-case e4=0: no integer root >= 6  [-1, 2, 5]
+PASS Branch A (e2!=0, e3=0, e4!=0): no integer root >= 6  [-1, 2, 4, 5]
+PASS Branch B (e2!=0, e3!=0): all 9 witness combinations have no integer root >= 6  [-1, 2, 3, 4, 5]
+
+==== 8/8 checks passed ====

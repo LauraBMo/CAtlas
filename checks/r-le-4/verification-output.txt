@@ -1,0 +1,126 @@
+==============================================================================
+A.  The backward tower
+==============================================================================
+PASS  A1  Lemma 1.1: e_r(beta) = f^(n-r)(beta)/(n-r)!  and formula (1.1)  (6 multisets with multiplicities, 6 betas incl. complex, all r)
+PASS  A2  Corollary 1.4: root of multiplicity mu has e_r = 0 for all r > n-mu
+
+==============================================================================
+B.  Centred closed forms  (2.2)-(2.4)
+==============================================================================
+PASS  B1  e_1..e_4 in the centroid-0 frame: (2.1) equals (2.2)-(2.4) as an identity in (n,beta,s2,s3,s4)
+PASS  B2  Newton's identities e_j = (1/j) sum (-1)^(i-1) e_(j-i) s_i  for s_1 = 0
+PASS  B3  (2.2)-(2.4) against direct differentiation, n = 4..10, centroid 0
+
+==============================================================================
+C.  Theorem 4.1: at most three distinct roots
+==============================================================================
+PASS  C1  s_2 = p b^2 (p+q)/q  for the three-root configuration
+PASS  C2  witness beta = b  <=>  q n(n-1) = p(p+q)   (dividing by b^2 != 0)
+PASS  C3  witness beta = c  <=>  p n(n-1) = q(p+q)
+PASS  C4  the equations q*n(n-1)=p(p+q) and p*n(n-1)=q(p+q) are impossible because n >= p+q+1 forces n(n-1) >= (p+q+1)(p+q), which exceeds p(p+q) and q(p+q)
+PASS  C5  witness criterion deg gcd(f,f^(k)) > 0  <=>  a root beta with e_(n-k)(beta)=0, six rigid 3-root families, all k
+PASS  C6  e_2 does not vanish at any root of 0^m 1^p c^q  (m<=8, p,q<=5): Theorem 4.1 checked independently of the inequalities
+
+==============================================================================
+D.  Theorem 5.1: type (n-3,1,1,1)
+==============================================================================
+PASS  D1  Res_z(v-quadratic, e_3) = -(n-3)^2 (n-2)^2 (n+1) (n^7-11n^5-2n^4+4n^3-20n^2-8)/288   [-(n - 3)**2*(n - 2)**2*(n + 1)*(n**7 - 11*n**5 - 2*n**4 + 4*n**3 - 20*n**2 - 8)/288]
+PASS  D2  e_3(0) = A/2 - 1 != 0 for n >= 4  (equals 5 at n = 4, increasing)
+PASS  D3  e_3(1) = -(n-3)(n-2)(2n+1)/6 != 0 for n >= 4
+PASS  D4  v,w are distinct, non-zero, and distinct from 0 and 1: disc(P_B) = 2A-3, P_B(0) = (2-A)/2, P_B(1) = 3 - A/2, all non-zero for n >= 4
+PASS  D5  s_3 = 1+v^3+w^3 = 3 - 3A/2  given v+w=-1, vw=(2-A)/2
+PASS  D6  the same with generic sigma_1 = v+w, sigma_2 = vw: v^3+w^3 = sigma_1^3-3 sigma_1 sigma_2
+
+==============================================================================
+E.  Theorem 6.1: type (n-4,2,1,1)
+==============================================================================
+PASS  E1  Case A: tau = -1 + i sqrt2 satisfies tau^2+2tau+3 = 0
+PASS  E2  Case A: with s_1 = s_2 = 0 and roots 1,1,tau,taubar one has s_3 = 12 and e_3(beta) = C(n,3) beta^3 - 4
+PASS  E3  Case A: e_3(0) = -4, e_3(1) = C(n,3)-4 >= 10-4 > 0 for n >= 5, and C(n,3) tau^3 = 4 is impossible because Im(tau^3) = sqrt2 != 0
+PASS  E4  Case B1: Res_z(v-quadratic, e_3) = -(n-4)(n-3)(deg 10)/288  with the decic above   [-(n - 4)*(n - 3)*(n**10 - 2*n**9 - 22*n**8 + 40*n**7 + 89*n**6 - 134*n]
+PASS  E5  Case B1: e_3(0) = A-4 != 0, e_3(1) = -(n-4)(n-3)(n+1)/3 != 0 for n >= 5
+PASS  E6  Case B1: v,y distinct and != 0,1 : disc = 2A-8, P_v(0) = (6-A)/2, P_v(1) = 6-A/2
+PASS  E7  Case B1: s_3 = 2+v^3+y^3 = 12-3A  given v+y=-2, vy=(6-A)/2
+PASS  E8  Case B2: e_1 = 0 and e_2 = -A/2 for the configuration 0^m, u,u, 1, y
+PASS  E9  Case B2: the two definitions of Norm e_3(beta), beta = 0, agree
+PASS  E9  Case B2: the two definitions of Norm e_3(beta), beta = 1, agree
+PASS  E9  Case B2: the two definitions of Norm e_3(beta), beta = u, agree
+PASS  E9  Case B2: the two definitions of Norm e_3(beta), beta = y, agree
+PASS  E10 Case B2: Norm e_3(0) = -(n-2)(n+1)(n^2-n-4)^2/54   [-(n - 2)*(n + 1)*(n**2 - n - 4)**2/54]
+PASS  E11 Case B2: Norm e_3(1) = (n-4)(n-2)(15n^4-45n^3+9n^2+41n+12)/162   [(n - 4)*(n - 2)*(15*n**4 - 45*n**3 + 9*n**2 + 41*n + 12)/162]
+PASS  E12 Case B2: Norm e_3(u) = -(n-4)^2(n-2)(n+1)(n^8-30n^6+20n^5+153n^4-300n^3+220n^2+48n+144)/7776   [-(n - 4)**2*(n - 2)*(n + 1)*(n**8 - 30*n**6 + 20*n**5 + 153*n**4 - 300]
+PASS  E13 Case B2: Norm e_3(y) = -(n-2)(4n^11-28n^10+26n^9+192n^8-404n^7-140n^6+821n^5-525n^4-51n^3+369n^2-120n+144)/486   [-(n - 2)*(4*n**11 - 28*n**10 + 26*n**9 + 192*n**8 - 404*n**7 - 140*n**]
+PASS  E14 Case B2: (n-2)(n+1) != 0 and n^2-n-4 >= 16 > 0 for n >= 5, so Norm e_3(0) != 0
+PASS  E15 Case B2: 15n^4-45n^3+9n^2+41n+12 = 15n^3(n-3) + 9n^2+41n+12 > 0 for n >= 4, so Norm e_3(1) != 0
+
+==============================================================================
+F.  Theorem 7.1, Case A: type (n-4,1,1,1,1) with s_2 = 0
+==============================================================================
+PASS  F1  Case A: e_3 = C(n,3) b^3 + p and e_4 = C(n,4) b^4 + (n-3) p b + q, consistent with (2.3)-(2.4) for s_1 = s_2 = 0, p = -s_3/3, q = -s_4/4
+PASS  F2  Case A1 (p = 0): e_3(beta) = C(n,3) beta^3 vanishes at beta = 0, and e_4(0) = q != 0, e_4(beta) = (1-C(n,4)) q != 0 at every other root (beta^4 = -q)
+PASS  F3  Case A2: 1 - kappa_1 = (C(n,3)-1)/C(n,3) != 0 and C(n,4)-n+3 != 0 for n >= 5 (C(n,4)-n+3 = 3 at n = 5 and increasing)
+PASS  F4  Case A2: Res_beta(beta^3+kappa_1 p', beta^4+p' beta+1) is a p'-free non-zero multiple of p'^4 kappa_1(1-kappa_1)^3 - 1   [-1]
+PASS  F5  Case A2: Res_beta(C(n,4)beta^4+(n-3)p' beta+1, beta^4+p' beta+1) is a p'-free non-zero multiple of p'^4 - kappa_2^3 (C(n,4)-1)/(n-4)   [-n**13/13824 + 11*n**12/6912 - 71*n**11/4608 + 211*n**10/230]
+PASS  F6  Case A2: the kappa-condition fails: its numerator is (3n^2-n+2)(deg 16)   [(3*n**2 - n + 2)*(n**16 - 9*n**15 + 45*n**14 - 215*n**13 + 8]
+PASS  F7  Case A2: 3n^2-n+2 > 0 for all real n (discriminant -23)
+
+==============================================================================
+G.  Theorem 7.1, Case B: type (n-4,1,1,1,1) with s_2 = n(n-1)
+==============================================================================
+PASS  G1  Case B: s_1 = 0, s_2 = A, s_3 = 3-3A/2-3tau, s_4 = A^2/2+4tau for f_tau
+PASS  G2  Case B: e_3(beta) = C(n,3)beta^3 - (n-2)(A/2)beta - 1 + A/2 + tau  and e_4(beta) = C(n,4)beta^4 - C(n-2,2)(A/2)beta^2 - (n-3)(1-A/2-tau)beta - tau  (checked against the general formula (2.3)-(2.4) fed with the exact s_3, s_4 of the family)
+PASS  G3  Case B: e_3(0;tau) = tau - tau_0 with tau_0 = 1-A/2 = -(n-2)(n+1)/2 ; e_3(1;tau) = tau - tau_1 ; e_4(0;tau) = -tau ; e_4(1;tau) = (n-4)(tau - tau_1')
+PASS  G4  Case B: tau_0 = -(n-2)(n+1)/2 and tau_1' = (n-3)(n-2)(5n+3)/24 (the latter from 5n^2-7n-6 = (5n+3)(n-2))
+PASS  G5  Case B: e_3(beta; Psi(beta)) = Phi_3(beta)/6  and  e_4(beta; Psi(beta)) = (n-4) beta Phi_4(beta)/24, where beta is a root of Q_tau iff tau = Psi(beta)
+PASS  G6  Case B: P_3(tau) := Res_b(Phi_3(b), tau-Psi(b)) agrees, up to a non-zero constant, with Res_x(Q_tau, e_3(x;tau)) from (6.4); both are cubics in tau
+PASS  G7  Case B: P_4b(tau) := Res_b(Phi_4(b), tau-Psi(b)) is a cubic in tau and Res_x(Q_tau, e_4(x;tau)) = tau * P_4b(tau) * (n-4)^2/24 ... (the tau factor comes from beta = 0)
+PASS  G8  Case B: leading coefficients  lc_tau P_3 = (n-3)^3 (n^2+2)^3 ,  lc_tau P_4b = (n-3)^3 (n^2+n+6)^3
+PASS  G9  (i)   P_3(0) = 3(n-3)^2(n-2)^3(n+1)^2 sept/8   [3*(n - 3)**2*(n - 2)**3*(n + 1)**2*(n**7 - 11*n**5 - 2*n**4 + 4*n**3 -]
+PASS  G10 (ii)  P_4b(tau_0) = (n-2)^2(n+1)(5n^2+3)(quintic)^2/8   [(n - 2)**2*(n + 1)*(5*n**2 + 3)*(n**5 - 3*n**4 - 9*n**3 + 31*n**2 - 24]
+PASS  G11 (iii) P_4b(tau_1) = (n-3)^2(n-2)^2 (deg 14)/216   [(n - 3)**2*(n - 2)**2*(8*n**14 - 76*n**13 + 222*n**12 - 519*n**11 + 34]
+PASS  G12 (iv)  P_3(tau_1') = (n-3)^2(n-2)^3 (deg 13)/13824   [(n - 3)**2*(n - 2)**3*(125*n**13 - 1275*n**12 + 2775*n**11 + 2511*n**1]
+PASS  G13 (v)   Res_tau(P_3,P_4b) = -27 (n-3)^7 (n-2)^6 (n+1)^2 (deg 11)(deg 45)/512
+PASS  G14 (v')  Res_b(Phi3,Phi4) = -27(n-3)^3(n-2)^2(n+1)(deg 11): the common root beta = beta' case
+PASS  G15 differences of the four exceptional values are non-zero for n >= 5: tau_0-tau_1' = -(n-2)(5n^2+3)/24, tau_1-tau_1' = (n-3)(n-2)(3n+1)/24
+
+==============================================================================
+H.  Positivity certificates for every auxiliary polynomial
+==============================================================================
+      certificate septic (Thm 5.1)                   P(4+t)=sum c_i t^i,  min c_i = 1        c_0 = 4536
+      certificate decic (Thm 6.1 B1)                 P(5+t)=sum c_i t^i,  min c_i = 1        c_0 = 1380096
+      certificate quartic (Thm 6.1 B2, beta=1)       P(5+t)=sum c_i t^i,  min c_i = 15       c_0 = 4192
+      certificate octic (Thm 6.1 B2, beta=u)         P(5+t)=sum c_i t^i,  min c_i = 1        c_0 = 48384
+      certificate deg 11 (Thm 6.1 B2, beta=y)        P(5+t)=sum c_i t^i,  min c_i = 4        c_0 = 16146144
+      certificate deg 16 (Thm 7.1 A2)                P(5+t)=sum c_i t^i,  min c_i = 1        c_0 = 10373308416
+      certificate quintic (Thm 7.1 B(ii))            P(5+t)=sum c_i t^i,  min c_i = 1        c_0 = 768
+      certificate deg 14 (Thm 7.1 B(iii))            P(5+t)=sum c_i t^i,  min c_i = 8        c_0 = 695402496
+      certificate deg 11 (Thm 7.1 B(v))              P(5+t)=sum c_i t^i,  min c_i = 6        c_0 = 3096576
+      certificate deg 45 (Thm 7.1 B(v))              P(5+t)=sum c_i t^i,  min c_i = 1        c_0 = 45786223569194313421160448
+PASS  H1  deg 13 (Thm 7.1 B(iv)): P(5) = -1059913728 != 0 and P(6+t) has all c_i >= 0, c_0 > 0, so P(n) != 0 for every integer n >= 5   [P(6) = 26154964152]
+      certificate deg 13 (Thm 7.1 B(iv), n >= 6)     P(6+t)=sum c_i t^i,  min c_i = 125      c_0 = 26154964152
+PASS  H2  every certificate above holds: 12 polynomials are positive on the relevant real half-lines, hence nonzero at every relevant integer n
+PASS  H0  every certified polynomial divides (over Q) the elimination identity it is used for, so the certificates are attached to the right factors
+PASS  H3  septic = n^4 (n^3-11n-2) + 4n^3-20n^2-8 and n^3-11n-2 >= 18 for n >= 4, so septic >= 18n^4-20n^2-8 > 0 for n >= 4
+      (certificates written to certificates.txt)
+
+==============================================================================
+I.  Instantiation: the same conclusions recomputed for each concrete n
+==============================================================================
+    (no symbolic factorisation is used here: for each n the relevant
+     resultants / norms / gcds are evaluated exactly at that n)
+PASS  I1  Theorem 5.1 for n = 4..40: Res_z(v-quadratic, e_3) != 0 at that n
+PASS  I2  Theorem 6.1 Case B1 for n = 5..40: the same for its quadratic
+PASS  I3  Theorem 6.1 Case B2 for n = 5..40: all four norms are non-zero at that n   (4.8s)
+PASS  I4  Theorem 7.1 Case A2 for n = 5..40: the kappa-condition numerator is non-zero
+PASS  I5  Theorem 7.1 Case B for n = 5..40: gcd(P_3,P_4b) = 1 at that n and the four exceptional tau values miss the opposite witness set   [failing n: []]
+PASS  I6  end-to-end: for n = 5..14 and tau in {1/3,-2/5,2}, the r=3 and r=4 conditions of the family f_tau, computed by direct differentiation and reduced modulo Q_tau, agree exactly with (6.4)-(6.5)
+
+==============================================================================
+J.  Sharpness: each rung is genuinely needed (Propositions 8.1, 8.2)
+==============================================================================
+PASS  J1  Prop 9.1: x^(n-3)(x^3-1) satisfies every rung except r = 3, for n = 4..20
+PASS  J2  Prop 9.2: x^(n-4)(x^2-1)(x^2+1-n(n-1)/2) satisfies r = 1,2,3 and fails r = 4, n = 5..20
+
+==============================================================================
+RESULT: 69 / 69 checks passed
+==============================================================================
