@@ -9,9 +9,14 @@ characteristic: 0
 rel:
   - [distinct_from, res/ca35-five-term-resultant-proofs, "The odd three-pair theorem has six through nine terms and a multiplicative opposite-pair structure, not the centered five-term support hypothesis."]
 refs: []
-support: text
+support: code
+evidence:
+  - path: checks/ca35-odd-three-pair/verify.jl
+    cmd: "cd checks/ca35-odd-three-pair && ./run.sh"
+    status: pass
+    sha256: "fbef6afa988a7d3be910b373f3e22f4c5f3b030d259edd2fba6f96075eaf2bca"
 created: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-06
 ---
 
 # Full-support odd three-pair forms
@@ -29,6 +34,11 @@ labelled rung-to-pair assignment. All 14 multiplicity partitions and all 44,226 
 systems have unit $\mathbb Q$-gcd, with no identically zero branch. The independently
 generated SymPy and Sage ledgers agree on every partition case-stream digest and gcd-use
 histogram. All 96 direct Hasse identity checks passed.
+
+An independent Julia re-implementation (`checks/ca35-odd-three-pair`, Nemo/FLINT, sharing no code
+with the SymPy and Sage ledgers) reproduces the 14 partitions, the 44,226 unit-gcd systems, the
+absence of zero branches and the 96 identities, and extends the gcd ledger to all 52 ordered
+compositions (179,334 systems), so the result does not depend on which pair is scaled to $U=1$.
 
 This is an exact structured-family exclusion **outside the completed five-term class**. Missing
 inner coefficients, four or more opposite pairs, non-opposite orbits and arbitrary-support CA35

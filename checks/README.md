@@ -24,10 +24,11 @@ not execute arbitrary code on `check`). Run checks explicitly.
 
 **Scope note.** Most of the project's computations live outside this repository, in the run
 directories (`.ultramath/<swarm>/mN/`), and are cited with `external: true`. What is vendored here
-is the subset that is small, self-contained and worth having next to the cards: the two checks
+is the subset that is small, self-contained and worth having next to the cards: the checks
 below. Expanding this directory is the most useful contribution the repository can receive.
 
 | check | proves | runtime |
 |---|---|---|
 | [`r-le-4`](r-le-4/) | a CA polynomial with a root of multiplicity ≥ n−4 is a pure power (all n) | ~13 s |
 | [`n5-1-5-centroid`](n5-1-5-centroid/) | the (n−5,1⁵) pattern is impossible when the repeated root is the centroid | ~8–10 min |
+| [`ca35-odd-three-pair`](ca35-odd-three-pair/) | degree 35: full-support odd three-pair forms are not CA (44,226 + 179,334 exact gcds; Julia) | ~26 s |

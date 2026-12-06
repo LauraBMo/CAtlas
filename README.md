@@ -13,7 +13,7 @@ point at a result card, and that result must point at evidence and a command.
 
 ```
 213 cards · 59 families · 115 results · 9 methods · 17 references · 7 strata · 5 questions · 1 plan
-52 web sources linked · 4 claims with runnable checks · every card readable in a browser
+52 web sources linked · 5 claims with runnable checks · every card readable in a browser
 ```
 
 ## Read it in five minutes

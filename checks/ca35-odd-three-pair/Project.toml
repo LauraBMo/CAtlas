@@ -1,0 +1,9 @@
+[deps]
+CasasAlvero = "82921d19-6e63-470c-8e60-efeb261a5897"
+Nemo = "2edaba10-b0f1-5616-af89-8c11ac63239a"
+
+[sources]
+CasasAlvero = {url = "https://github.com/LauraBMo/Casas-Alvero.jl", rev = "78b4db446c615af4e083d9e0adcbfada03f96cdd"}
+
+[compat]
+Nemo = "0.57"

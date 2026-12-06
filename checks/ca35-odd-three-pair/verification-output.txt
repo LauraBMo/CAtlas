@@ -1,0 +1,86 @@
+== partitions (the card's ledger: p ≥ q ≥ s)
+m=5 (3, 1, 1)     systems=243    unit=243    zero=0  ids=5  struct=true  top=[-1, -1, 594]     uses 2:243
+m=5 (2, 2, 1)     systems=243    unit=243    zero=0  ids=5  struct=true  top=[-1, -1, 594]     uses 2:216 3:27
+m=6 (4, 1, 1)     systems=729    unit=729    zero=0  ids=6  struct=true  top=[-1, -1, 594]     uses 2:729
+m=6 (3, 2, 1)     systems=729    unit=729    zero=0  ids=6  struct=true  top=[-1, -1, 594]     uses 2:648 3:81
+m=6 (2, 2, 2)     systems=729    unit=729    zero=0  ids=6  struct=true  top=[-2, -2, 593]     uses 2:567 3:162
+m=7 (5, 1, 1)     systems=2187   unit=2187   zero=0  ids=7  struct=true  top=[-1, -1, 594]     uses 2:2187
+m=7 (4, 2, 1)     systems=2187   unit=2187   zero=0  ids=7  struct=true  top=[-1, -1, 594]     uses 2:1944 3:243
+m=7 (3, 3, 1)     systems=2187   unit=2187   zero=0  ids=7  struct=true  top=[-1, -1, 594]     uses 2:1944 3:162 4:81
+m=7 (3, 2, 2)     systems=2187   unit=2187   zero=0  ids=7  struct=true  top=[-2, -2, 593]     uses 2:1701 3:486
+m=8 (6, 1, 1)     systems=6561   unit=6561   zero=0  ids=8  struct=true  top=[-1, -1, 594]     uses 2:6561
+m=8 (5, 2, 1)     systems=6561   unit=6561   zero=0  ids=8  struct=true  top=[-1, -1, 594]     uses 2:5832 3:729
+m=8 (4, 3, 1)     systems=6561   unit=6561   zero=0  ids=8  struct=true  top=[-1, -1, 594]     uses 2:5832 3:486 4:243
+m=8 (4, 2, 2)     systems=6561   unit=6561   zero=0  ids=8  struct=true  top=[-2, -2, 593]     uses 2:5103 3:1458
+m=8 (3, 3, 2)     systems=6561   unit=6561   zero=0  ids=8  struct=true  top=[-2, -2, 593]     uses 2:5103 3:1215 4:243
+
+PASS  14 multiplicity partitions
+PASS  44,226 labelled systems
+PASS  every system has a unit QQ-gcd
+PASS  no identically zero branch
+PASS  96 Hasse identities h_k(x^2) == H_k f
+PASS  x = 0 witnesses exactly the non-rung derivatives
+PASS  top rung W-coefficients are -s, -s, 595-s
+
+== all ordered compositions (beyond the card: every choice of which pair is scaled to 1)
+m=5 (1, 1, 3)     systems=243    unit=243    zero=0  ids=5  struct=true  top=[-3, -3, 592]     uses 2:216 3:18 4:9
+m=5 (1, 2, 2)     systems=243    unit=243    zero=0  ids=5  struct=true  top=[-2, -2, 593]     uses 2:189 3:54
+m=5 (1, 3, 1)     systems=243    unit=243    zero=0  ids=5  struct=true  top=[-1, -1, 594]     uses 2:216 3:18 4:9
+m=5 (2, 1, 2)     systems=243    unit=243    zero=0  ids=5  struct=true  top=[-2, -2, 593]     uses 2:216 3:27
+m=5 (2, 2, 1)     systems=243    unit=243    zero=0  ids=5  struct=true  top=[-1, -1, 594]     uses 2:216 3:27
+m=5 (3, 1, 1)     systems=243    unit=243    zero=0  ids=5  struct=true  top=[-1, -1, 594]     uses 2:243
+m=6 (1, 1, 4)     systems=729    unit=729    zero=0  ids=6  struct=true  top=[-4, -4, 591]     uses 2:648 3:54 4:18 5:9
+m=6 (1, 2, 3)     systems=729    unit=729    zero=0  ids=6  struct=true  top=[-3, -3, 592]     uses 2:567 3:135 4:27
+m=6 (1, 3, 2)     systems=729    unit=729    zero=0  ids=6  struct=true  top=[-2, -2, 593]     uses 2:567 3:135 4:27
+m=6 (1, 4, 1)     systems=729    unit=729    zero=0  ids=6  struct=true  top=[-1, -1, 594]     uses 2:648 3:54 4:18 5:9
+m=6 (2, 1, 3)     systems=729    unit=729    zero=0  ids=6  struct=true  top=[-3, -3, 592]     uses 2:648 3:54 4:27
+m=6 (2, 2, 2)     systems=729    unit=729    zero=0  ids=6  struct=true  top=[-2, -2, 593]     uses 2:567 3:162
+m=6 (2, 3, 1)     systems=729    unit=729    zero=0  ids=6  struct=true  top=[-1, -1, 594]     uses 2:648 3:54 4:27
+m=6 (3, 1, 2)     systems=729    unit=729    zero=0  ids=6  struct=true  top=[-2, -2, 593]     uses 2:648 3:81
+m=6 (3, 2, 1)     systems=729    unit=729    zero=0  ids=6  struct=true  top=[-1, -1, 594]     uses 2:648 3:81
+m=6 (4, 1, 1)     systems=729    unit=729    zero=0  ids=6  struct=true  top=[-1, -1, 594]     uses 2:729
+m=7 (1, 1, 5)     systems=2187   unit=2187   zero=0  ids=7  struct=true  top=[-5, -5, 590]     uses 2:1944 3:162 4:54 5:18 6:9
+m=7 (1, 2, 4)     systems=2187   unit=2187   zero=0  ids=7  struct=true  top=[-4, -4, 591]     uses 2:1701 3:405 4:54 5:27
+m=7 (1, 3, 3)     systems=2187   unit=2187   zero=0  ids=7  struct=true  top=[-3, -3, 592]     uses 2:1701 3:324 4:162
+m=7 (1, 4, 2)     systems=2187   unit=2187   zero=0  ids=7  struct=true  top=[-2, -2, 593]     uses 2:1701 3:405 4:54 5:27
+m=7 (1, 5, 1)     systems=2187   unit=2187   zero=0  ids=7  struct=true  top=[-1, -1, 594]     uses 2:1944 3:162 4:54 5:18 6:9
+m=7 (2, 1, 4)     systems=2187   unit=2187   zero=0  ids=7  struct=true  top=[-4, -4, 591]     uses 2:1944 3:162 4:54 5:27
+m=7 (2, 2, 3)     systems=2187   unit=2187   zero=0  ids=7  struct=true  top=[-3, -3, 592]     uses 2:1701 3:405 4:81
+m=7 (2, 3, 2)     systems=2187   unit=2187   zero=0  ids=7  struct=true  top=[-2, -2, 593]     uses 2:1701 3:405 4:81
+m=7 (2, 4, 1)     systems=2187   unit=2187   zero=0  ids=7  struct=true  top=[-1, -1, 594]     uses 2:1944 3:162 4:54 5:27
+m=7 (3, 1, 3)     systems=2187   unit=2187   zero=0  ids=7  struct=true  top=[-3, -3, 592]     uses 2:1944 3:162 4:81
+m=7 (3, 2, 2)     systems=2187   unit=2187   zero=0  ids=7  struct=true  top=[-2, -2, 593]     uses 2:1701 3:486
+m=7 (3, 3, 1)     systems=2187   unit=2187   zero=0  ids=7  struct=true  top=[-1, -1, 594]     uses 2:1944 3:162 4:81
+m=7 (4, 1, 2)     systems=2187   unit=2187   zero=0  ids=7  struct=true  top=[-2, -2, 593]     uses 2:1944 3:243
+m=7 (4, 2, 1)     systems=2187   unit=2187   zero=0  ids=7  struct=true  top=[-1, -1, 594]     uses 2:1944 3:243
+m=7 (5, 1, 1)     systems=2187   unit=2187   zero=0  ids=7  struct=true  top=[-1, -1, 594]     uses 2:2187
+m=8 (1, 1, 6)     systems=6561   unit=6561   zero=0  ids=8  struct=true  top=[-6, -6, 589]     uses 2:5832 3:486 4:162 5:54 6:18 7:9
+m=8 (1, 2, 5)     systems=6561   unit=6561   zero=0  ids=8  struct=true  top=[-5, -5, 590]     uses 2:5103 3:1215 4:162 5:54 6:27
+m=8 (1, 3, 4)     systems=6561   unit=6561   zero=0  ids=8  struct=true  top=[-4, -4, 591]     uses 2:5103 3:972 4:405 5:81
+m=8 (1, 4, 3)     systems=6561   unit=6561   zero=0  ids=8  struct=true  top=[-3, -3, 592]     uses 2:5103 3:972 4:405 5:81
+m=8 (1, 5, 2)     systems=6561   unit=6561   zero=0  ids=8  struct=true  top=[-2, -2, 593]     uses 2:5103 3:1215 4:162 5:54 6:27
+m=8 (1, 6, 1)     systems=6561   unit=6561   zero=0  ids=8  struct=true  top=[-1, -1, 594]     uses 2:5832 3:486 4:162 5:54 6:18 7:9
+m=8 (2, 1, 5)     systems=6561   unit=6561   zero=0  ids=8  struct=true  top=[-5, -5, 590]     uses 2:5832 3:486 4:162 5:54 6:27
+m=8 (2, 2, 4)     systems=6561   unit=6561   zero=0  ids=8  struct=true  top=[-4, -4, 591]     uses 2:5103 3:1215 4:162 5:81
+m=8 (2, 3, 3)     systems=6561   unit=6561   zero=0  ids=8  struct=true  top=[-3, -3, 592]     uses 2:5103 3:972 4:486
+m=8 (2, 4, 2)     systems=6561   unit=6561   zero=0  ids=8  struct=true  top=[-2, -2, 593]     uses 2:5103 3:1215 4:162 5:81
+m=8 (2, 5, 1)     systems=6561   unit=6561   zero=0  ids=8  struct=true  top=[-1, -1, 594]     uses 2:5832 3:486 4:162 5:54 6:27
+m=8 (3, 1, 4)     systems=6561   unit=6561   zero=0  ids=8  struct=true  top=[-4, -4, 591]     uses 2:5832 3:486 4:162 5:81
+m=8 (3, 2, 3)     systems=6561   unit=6561   zero=0  ids=8  struct=true  top=[-3, -3, 592]     uses 2:5103 3:1215 4:243
+m=8 (3, 3, 2)     systems=6561   unit=6561   zero=0  ids=8  struct=true  top=[-2, -2, 593]     uses 2:5103 3:1215 4:243
+m=8 (3, 4, 1)     systems=6561   unit=6561   zero=0  ids=8  struct=true  top=[-1, -1, 594]     uses 2:5832 3:486 4:162 5:81
+m=8 (4, 1, 3)     systems=6561   unit=6561   zero=0  ids=8  struct=true  top=[-3, -3, 592]     uses 2:5832 3:486 4:243
+m=8 (4, 2, 2)     systems=6561   unit=6561   zero=0  ids=8  struct=true  top=[-2, -2, 593]     uses 2:5103 3:1458
+m=8 (4, 3, 1)     systems=6561   unit=6561   zero=0  ids=8  struct=true  top=[-1, -1, 594]     uses 2:5832 3:486 4:243
+m=8 (5, 1, 2)     systems=6561   unit=6561   zero=0  ids=8  struct=true  top=[-2, -2, 593]     uses 2:5832 3:729
+m=8 (5, 2, 1)     systems=6561   unit=6561   zero=0  ids=8  struct=true  top=[-1, -1, 594]     uses 2:5832 3:729
+m=8 (6, 1, 1)     systems=6561   unit=6561   zero=0  ids=8  struct=true  top=[-1, -1, 594]     uses 2:6561
+
+PASS  52 ordered compositions
+PASS  179,334 labelled systems, every one with a unit QQ-gcd
+PASS  no identically zero branch (compositions)
+
+RESULT: 10 / 10 checks passed
+WALL 25.98 s
+
+# recorded 2026-12-06 with CasasAlvero.jl 78b4db4, Nemo 0.57, wall 26 s
