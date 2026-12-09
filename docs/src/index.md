@@ -9,7 +9,7 @@ file per family, with the results that settle it, the methods that failed, the l
 open fronts — plus the code that backs the claims. Nothing here proves or disproves the conjecture;
 what it does is make the state of the search checkable.
 
-**271 cards** · 83 families · 149 results · 9 methods · 17 references · 7 strata · 5 questions · 1 plan.
+**278 cards** · 87 families · 152 results · 9 methods · 17 references · 7 strata · 5 questions · 1 plan.
 
 ## Browse
 
