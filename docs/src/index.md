@@ -10,7 +10,7 @@ open fronts — plus the code that backs the claims. Nothing here proves or disp
 what it does is make the state of the search checkable.
 
 **213 cards** · 59 families · 115 results · 9 methods · 17 references · 7 strata · 5 questions ·
-1 plan · 206 run reports, each cited by a card or listed in the superseded ledger.
+1 plan.
 
 ## Browse
 

@@ -105,10 +105,13 @@ source file on GitHub; every `checks/` path links to the code.
 
 - **Card** — the selected card, its typed edges, its external links, its code, and a badge for
   `support`.
-- **Graph** — the whole database. Layered by default (stratum → family → result → method/reference,
-  sub-columns when a kind is large), force layout on request, filters by kind and status, wheel zoom,
-  drag to pan, click a node to open its card, and "neighbours of selection" to isolate a
-  neighbourhood.
+- **Graph** — the whole database, drawn with Cytoscape.js (inlined, so the page still works offline).
+  Layered by default (stratum → family → result → method/reference), force layout on request,
+  filters by kind and status. Click a node to read its card in a side panel without leaving the
+  graph; click it again or double-click to highlight its neighbours. Drag a node to move it, drag
+  the background to pan, wheel to zoom at the cursor. Right-click a node to open the full card, hide
+  it, highlight only its `settled_by` or `part_of` neighbours, or centre on it; "reset view" brings
+  hidden nodes back.
 
 ## checks/ — the code behind the claims
 
@@ -154,11 +157,11 @@ Full workflow, review checklist and the traps: [CONTRIBUTING.md](CONTRIBUTING.md
 db/            the cards — the product
   strat/ fam/ res/ meth/ ref/ q/ plan/
 checks/        proof code, one directory per claim
-src/           the engine: parser, validator, graph, exporters, figures, sync
+src/           the engine: parser, validator, graph, exporters, figures
 bin/catlas      the CLI
 docs/          Documenter site + generated browser and figures
-test/          Pkg.test(): parser, database invariants, exporters, sync
-build/         generated: index.json, graph, reports, browser  (gitignored)
+test/          Pkg.test(): parser, database invariants, exporters
+build/         generated: index.json, graph, browser  (gitignored)
 ```
 
 ## State of the mathematics

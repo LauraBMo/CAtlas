@@ -45,6 +45,13 @@ end
     end
     @test isempty(errs)
 
+    # `catlas check --strict`: CI runs only Pkg.test(), so this is where warnings are enforced
+    warns = [f for f in F if f.level == :warn]
+    for w in warns
+        @info "warning" w.code w.where w.msg
+    end
+    @test isempty(warns)
+
     g = build_graph(d)
     @test length(CAtlas.components(g)) == 1
     @test isempty(CAtlas.relation_cycles(g, "part_of"))
@@ -102,6 +109,12 @@ end
         html = read(joinpath(tmp, "index.html"), String)
         @test occursin("id=\"tabgraph\"", html)      # the graph tab is part of the page
         @test occursin("katex", html)                # maths rendering is wired
+        # the graph library is inlined, not fetched: the page must work offline
+        for f in CAtlas.VENDOR_JS
+            @test occursin(read(joinpath(CAtlas.ASSETS_DIR, "vendor", f), String), html)
+        end
+        @test occursin(read(joinpath(CAtlas.ASSETS_DIR, "graph.js"), String), html)
+        @test !occursin(r"<script[^>]*src=[^>]*cytoscape", html)
         @test occursin("\"cards\"", read(joinpath(tmp, "index.json"), String))
     end
 end

@@ -22,10 +22,10 @@ evidence:
 `bin/catlas check` verifies that the path exists; it never runs the command (a card database must
 not execute arbitrary code on `check`). Run checks explicitly.
 
-**Scope note.** Most of the project's computations live outside this repository, in the run
-directories (`.ultramath/<swarm>/mN/`), and are cited with `external: true`. What is vendored here
-is the subset that is small, self-contained and worth having next to the cards: the checks
-below. Expanding this directory is the most useful contribution the repository can receive.
+**Scope note.** Nothing outside this repository is cited: a card's claim is backed by a check here
+(`support: code`), argued in the card itself (`support: text`), or marked `support: none`. The checks
+below are the claims small and self-contained enough to live next to the cards. Expanding this
+directory is the most useful contribution the repository can receive.
 
 | check | proves | runtime |
 |---|---|---|

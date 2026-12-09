@@ -1,21 +1,18 @@
 JULIA ?= $(HOME)/.local/bin/julia
 
-.PHONY: check strict build test sync docs clean
+.PHONY: check strict build test docs clean
 
 check:                       ## validate every card and the graph
 	bin/catlas check
 
-strict:                      ## treat warnings as errors (CI mode inside the project)
+strict:                      ## treat warnings as errors (what Pkg.test, hence CI, enforces)
 	bin/catlas check --strict
 
 build:                       ## regenerate build/, docs/img and the browsable site
 	bin/catlas build
 
-test:                        ## Pkg.test(): parser, invariants, exporters, sync
+test:                        ## Pkg.test(): parser, invariants, exporters
 	$(JULIA) --project=. -e 'using Pkg; Pkg.test()'
-
-sync:                        ## re-read the project's run tree into data/reports.tsv
-	bin/catlas sync
 
 docs:                        ## build the Documenter site locally
 	$(JULIA) --project=docs -e 'using Pkg; Pkg.develop(path="."); Pkg.instantiate()'

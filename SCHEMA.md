@@ -140,4 +140,5 @@ Obsidian note: open `db/` as the vault root, so that `[[fam/x]]` resolves to `db
 | W013 | warn | reference card with no `url:` |
 | W014 | warn | strong status with `support: none` — nothing here backs it |
 
-`catlas check --strict` turns warnings into errors, which is what CI runs.
+`catlas check --strict` turns warnings into errors. CI enforces the same through `Pkg.test()`, which
+fails on any warning.

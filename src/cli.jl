@@ -93,7 +93,7 @@ function cmd_build(args)
         cp(joinpath(root, "docs", "img", f), joinpath(site, "img", f); force = true)
     end
     write_html(d, joinpath(b, "html", "index.html"))
-    println("built $(length(d.cards)) cards → build/ (index, graph, reports, browser) and docs/ (figures, families.html)")
+    println("built $(length(d.cards)) cards → build/ (index, graph, browser) and docs/ (figures, families.html)")
     return 0
 end
 
