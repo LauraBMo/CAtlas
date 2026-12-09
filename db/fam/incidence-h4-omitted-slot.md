@@ -22,5 +22,6 @@ $N-4$ to a different centre $d$. Arbitrary positive distance multiplicities, rep
 residuals, and either multiplicity or terminal status at $d$ are allowed.
 
 No bad associated component in characteristic zero has this order pattern. The proof handles the
-$N-4=\mu_d$ nonzero Hasse gap separately from the higher-row case. Unequal $h\ge5$ and shorter initial
-runs remain outside the result; it is not a universal induction over words.
+$N-4=\mu_d$ nonzero Hasse gap separately from the higher-row case. The $h=5$ continuation is now
+proved as well ([[fam/incidence-h5-omitted-slot]]), so unequal $h\ge6$ and shorter initial runs remain
+outside this result; it is not a universal induction over words.

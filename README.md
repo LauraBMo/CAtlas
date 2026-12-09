@@ -12,8 +12,8 @@ it does is make the state of the search *checkable*: every card that says a fami
 point at a result card, and that result must point at evidence and a command.
 
 ```
-213 cards · 59 families · 115 results · 9 methods · 17 references · 7 strata · 5 questions · 1 plan
-52 web sources linked · 5 claims with runnable checks · every card readable in a browser
+271 cards · 83 families · 149 results · 9 methods · 17 references · 7 strata · 5 questions · 1 plan
+56 web sources linked · 5 claims with runnable checks · every card readable in a browser
 ```
 
 ## Read it in five minutes
@@ -40,7 +40,7 @@ From Julia:
 
 ```julia
 using CAtlas
-d = load_db(".")                     # 213 cards
+d = load_db(".")                     # 271 cards
 d.byid["fam/n35-centred-5-term"].status      # :excluded
 [node.id for node in d.cards if node.status == "open"]
 ```

@@ -84,3 +84,4 @@ RESULT: 10 / 10 checks passed
 WALL 25.98 s
 
 # recorded 2026-12-06 with CasasAlvero.jl 78b4db4, Nemo 0.57, wall 26 s
+# re-run 2026-12-09 with CasasAlvero.jl 9d26a0a (same code, ported onto the atlas layout): 10 / 10 checks passed
