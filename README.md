@@ -76,8 +76,8 @@ Nine typed relations, each with a declared domain and range: `part_of`, `reduces
 
 | kind | statuses | |
 |---|---|---|
-| family | `excluded` `partial` `open` `near-miss` `counterexample` | excluded = no non-pure-power member |
-| result | `proved` `formalized` `obstruction` `modular` `audit` `conditional` | `modular` ≠ `proved`; `obstruction` ≠ counterexample |
+| family | `excluded` `partial` `open` `near-miss` `counterexample` `survey` | excluded = no non-pure-power member |
+| result | `proved` `formalized` `obstruction` `modular` `audit` `conditional` `retracted` | `modular` ≠ `proved`; `obstruction` ≠ counterexample |
 | method | `active` `limited` `failed` `untested` | failed methods stay, with the reason |
 | reference | `read` `partial` `snippet-only` `unread` | provenance, honestly |
 | question | `open` `partial` `answered` | |
